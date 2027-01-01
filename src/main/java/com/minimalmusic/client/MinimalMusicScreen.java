@@ -47,7 +47,7 @@ public class MinimalMusicScreen extends Screen {
         addRenderableWidget(new IntSlider(left, 84, 150, 0, 50, config.variationPercent,
                 value -> Component.translatable("minimalmusic.variation", value),
                 value -> config.variationPercent = value));
-        addRenderableWidget(new IntSlider(right, 84, 150, 0, 20, config.firstSongMinutes,
+        addRenderableWidget(new IntSlider(right, 84, 150, 0, 60, config.firstSongMinutes,
                 value -> Component.translatable("minimalmusic.first_delay", value),
                 value -> config.firstSongMinutes = value));
 
