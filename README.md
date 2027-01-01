@@ -12,7 +12,7 @@ Open **Options > Music & Sounds > Minimal Music** (top right).
 | Music volume | 25% | The same setting as Minecraft's Music slider |
 | Time between songs | 20 min | Start of one song to start of the next, 1 to 120 minutes |
 | Random variation | 0% | Lets each gap drift by up to 50% either way |
-| First song after | 1 min | Wait before the first song after launching the game |
+| First song after | 25 mins | Wait before the first song after launching the game |
 | Legacy songs only | Off | Only the 12 original C418 survival tracks |
 | Legacy creative | Off | Adds the 6 C418 creative tracks to the legacy list |
 | Also limit title screen music | Off | Applies the timing to the title screen too |
