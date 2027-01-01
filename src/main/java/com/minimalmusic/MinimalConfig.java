@@ -20,7 +20,7 @@ public class MinimalConfig {
     public int intervalMinutes = 20;
     /** How far each gap may drift from the interval, as a percentage. */
     public int variationPercent = 0;
-    public int firstSongMinutes = 1;
+    public int firstSongMinutes = 25;
     public boolean legacyOnly = false;
     public boolean legacyCreative = false;
     public boolean limitTitleMusic = false;
@@ -55,7 +55,7 @@ public class MinimalConfig {
     public void sanitize() {
         intervalMinutes = clamp(intervalMinutes, 1, 120);
         variationPercent = clamp(variationPercent, 0, 50);
-        firstSongMinutes = clamp(firstSongMinutes, 0, 20);
+        firstSongMinutes = clamp(firstSongMinutes, 0, 60);
     }
 
     public void resetSettings() {
