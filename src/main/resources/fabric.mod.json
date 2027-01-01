@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "minimalmusic",
+  "version": "${version}",
+  "name": "Minimal Music",
+  "description": "Makes Minecraft's music play much less often.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.minimalmusic.client.MinimalMusicClient"]
+  },
+  "mixins": ["minimalmusic.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

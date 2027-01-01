@@ -1,0 +1,29 @@
+{
+  "legacy": {
+    "sounds": [
+      { "name": "minecraft:music/game/calm1", "stream": true },
+      { "name": "minecraft:music/game/calm2", "stream": true },
+      { "name": "minecraft:music/game/calm3", "stream": true },
+      { "name": "minecraft:music/game/hal1", "stream": true },
+      { "name": "minecraft:music/game/hal2", "stream": true },
+      { "name": "minecraft:music/game/hal3", "stream": true },
+      { "name": "minecraft:music/game/hal4", "stream": true },
+      { "name": "minecraft:music/game/nuance1", "stream": true },
+      { "name": "minecraft:music/game/nuance2", "stream": true },
+      { "name": "minecraft:music/game/piano1", "stream": true },
+      { "name": "minecraft:music/game/piano2", "stream": true },
+      { "name": "minecraft:music/game/piano3", "stream": true }
+    ]
+  },
+  "legacy_with_creative": {
+    "sounds": [
+      { "name": "minimalmusic:legacy", "type": "event", "weight": 12 },
+      { "name": "minecraft:music/game/creative/creative1", "stream": true },
+      { "name": "minecraft:music/game/creative/creative2", "stream": true },
+      { "name": "minecraft:music/game/creative/creative3", "stream": true },
+      { "name": "minecraft:music/game/creative/creative4", "stream": true },
+      { "name": "minecraft:music/game/creative/creative5", "stream": true },
+      { "name": "minecraft:music/game/creative/creative6", "stream": true }
+    ]
+  }
+}

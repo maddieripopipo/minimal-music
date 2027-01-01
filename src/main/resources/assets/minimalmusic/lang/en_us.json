@@ -1,0 +1,18 @@
+{
+  "minimalmusic.button": "Minimal Music",
+  "minimalmusic.title": "Minimal Music Settings",
+  "minimalmusic.enabled": "Mod enabled",
+  "minimalmusic.enabled.tooltip": "Off gives you normal Minecraft music timing.",
+  "minimalmusic.volume": "Music volume: %s%%",
+  "minimalmusic.interval": "Time between songs: %s min (%s Minecraft days)",
+  "minimalmusic.variation": "Random variation: %s%%",
+  "minimalmusic.first_delay": "First song after: %s min",
+  "minimalmusic.legacy": "Legacy songs only",
+  "minimalmusic.legacy.tooltip": "Only the original C418 survival tracks, in every biome and dimension.",
+  "minimalmusic.creative": "Legacy creative",
+  "minimalmusic.creative.tooltip": "Also include the six C418 creative mode tracks. Needs Legacy songs only.",
+  "minimalmusic.title_music": "Also limit title screen music",
+  "minimalmusic.play": "Play a song now",
+  "minimalmusic.stop": "Stop song",
+  "minimalmusic.reset": "Reset to defaults"
+}
